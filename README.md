@@ -4,7 +4,7 @@
 
 I'm building machine-learning skills on top of a quantitative background (Applied Mathematics in Economics & Finance, University of Toronto) and hands-on industry experience. As a licensed life insurance advisor, I've spent years on needs analysis, term life recommendations and estate planning, so I know where the data comes from, how decisions get made and what clients actually need explained.
 
-🎯 **Looking for a co-op starting May 2027** in **AI for insurance and finance** or **applied research**.
+🎯 **Looking for a co-op starting May 2027** in **AI risk, governance and compliance**, **AI for insurance and finance**, or **applied research**.
 
 ---
 
@@ -24,15 +24,15 @@ I'm building machine-learning skills on top of a quantitative background (Applie
 ### 🧰 Skills
 
 - **Languages and tools:** Python, pandas, NumPy, scikit-learn, SciPy, matplotlib, seaborn, Jupyter, Git
-- **Machine learning:** regression and classification, data cleaning and EDA, leak-free pipelines, cross-validation and tuning, imbalanced data (class weights, SMOTE), model evaluation (ROC/PR-AUC, bootstrap CIs), error analysis
+- **Machine learning:** regression and classification, neural networks (MLP), data cleaning and EDA, leak-free pipelines, cross-validation and tuning, imbalanced data (class weights, SMOTE), model evaluation (ROC/PR-AUC, bootstrap CIs), error analysis
 - **Forecasting and model risk:** mortality modelling (Lee-Carter), time-based backtesting against benchmarks, validation windows, permutation importance
 - **Applied LLMs:** structured extraction with schema validation, output verification, evaluation harnesses, pydantic, pytest
 - **Domain:** life insurance (term products, client fact-finding, needs analysis, pricing), estate planning, financial mathematics, OSFI E-23 model risk
 
 ### 🎓 Education and credentials
 
-- **Master of Artificial Intelligence**, Seneca Polytechnic, Toronto (in progress)
-- **Applied Mathematics in Economics & Finance**, University of Toronto, 2018
+- **Master of Artificial Intelligence**, Seneca Polytechnic, Toronto (expected December 2027); President's Honour List, Fall 2026
+- **BSc, Applied Mathematics in Economics and Finance**, University of Toronto, 2018
 - **CLU®** (Chartered Life Underwriter)
 
 ### 📫 Contact
